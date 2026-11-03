@@ -1,0 +1,16 @@
+* {
+  font-family: Monocraft, serif;
+  text-align: center;
+}
+
+body {
+  background-color: orange;
+}
+
+h1 {
+  color: white; 
+}
+
+li, a {
+  color: yellow;
+}
